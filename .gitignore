@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+nul
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Cache & Temp
+mapping_cache.json
+*.db
+*.sqlite3
+
+# Data files (user uploads)
+*.xlsx
+*.xls
+*.csv
+
+# Temp files
+temp_*.txt
+
+# Claude
+.claude/
+
+# Videos
+*.mp4
+
+# Misc
+analyze_file.py
+check_file_structure.py
+create_test_db.py
+read_excel_file.py
